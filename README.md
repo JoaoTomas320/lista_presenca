@@ -1,2 +1,4 @@
 # lista_presenca
-Projeto acâdemico feito por João Tomás
+Nome: João Louvath Tomás
+Nº 08
+Turma: II12B
